@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hola, soy Ana Pérez 👋
+**Desarrolladora web junior** · Castilla y León, España
 
-<!--
-**asohany82-coder/asohany82-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Me estoy formando en desarrollo de software especializado en servicios de usuario y cliente.
 
-Here are some ideas to get you started:
+## Tecnologías
+HTML · CSS · JavaScript · Node.js · Git · GitHub Actions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos destacados
+- **formulario-contacto**: formulario accesible con validación, pruebas automáticas e integración continua.
+
+## Contacto
+ana@ejemplo.es
